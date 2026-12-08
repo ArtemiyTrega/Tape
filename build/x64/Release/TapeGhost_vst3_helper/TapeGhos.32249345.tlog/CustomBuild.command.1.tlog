@@ -1,0 +1,22 @@
+^Z:\DIPL\TAPEGHOST\BUILD\CMAKEFILES\81DD2A71A946C59415CDA71047671CAC\TAPEGHOST_VST3_HELPER.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-GVisual Studio 17 2022" -SZ:/dipl/TapeGhost/JUCE/extras/Build/CMake/juce_vst3_helper -BZ:/dipl/TapeGhost/build/vst3_helpers/TapeGhost -Dhelper_name=vst3_helper -Dsource_file=Z:/dipl/TapeGhost/JUCE/modules/juce_audio_plugin_client/VST3/juce_VST3ManifestHelper.cpp -Dshared_defs_file=Z:/dipl/TapeGhost/build/vst3_helpers/TapeGhost/shared_defs_Release.txt -Dshared_incs_file=Z:/dipl/TapeGhost/build/vst3_helpers/TapeGhost/shared_incs_Release.txt "-DCMAKE_CXX_COMPILER=C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe" -DCMAKE_RC_COMPILER=rc
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" --build Z:/dipl/TapeGhost/build/vst3_helpers/TapeGhost
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^Z:\DIPL\TAPEGHOST\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SZ:/dipl/TapeGhost -BZ:/dipl/TapeGhost/build --check-stamp-file Z:/dipl/TapeGhost/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

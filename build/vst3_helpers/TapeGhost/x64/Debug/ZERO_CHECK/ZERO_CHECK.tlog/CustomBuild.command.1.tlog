@@ -1,0 +1,10 @@
+^Z:\DIPL\TAPEGHOST\BUILD\VST3_HELPERS\TAPEGHOST\CMAKEFILES\97436766ED000074DE9184937E5F507B\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SZ:/dipl/TapeGhost/JUCE/extras/Build/CMake/juce_vst3_helper -BZ:/dipl/TapeGhost/build/vst3_helpers/TapeGhost --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file Z:/dipl/TapeGhost/build/vst3_helpers/TapeGhost/juce_vst3_manifest_helper.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

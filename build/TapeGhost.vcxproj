@@ -1,0 +1,410 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{42ACC2FA-49CF-312F-BC7B-3F36632839A5}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>TapeGhost</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Z:\dipl\TapeGhost\build\TapeGhost_artefacts\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">TapeGhost.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">TapeGhost_SharedCode</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Z:\dipl\TapeGhost\build\TapeGhost_artefacts\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">TapeGhost.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">TapeGhost_SharedCode</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Z:\dipl\TapeGhost\build\TapeGhost_artefacts\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">TapeGhost.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">TapeGhost_SharedCode</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Z:\dipl\TapeGhost\build\TapeGhost_artefacts\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">TapeGhost.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">TapeGhost_SharedCode</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode;Z:\dipl\TapeGhost\Source;Z:\dipl\TapeGhost\JUCE\modules;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8 /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=1;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;JUCE_SHARED_CODE=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_IsSynth=1;JucePlugin_ManufacturerCode=0x59726e31;JucePlugin_Manufacturer="ArtemiyTrega";JucePlugin_ManufacturerWebsite="";JucePlugin_ManufacturerEmail="";JucePlugin_PluginCode=0x54706773;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=1;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name="TapeGhost";JucePlugin_Desc="TapeGhost";JucePlugin_Version=1.0.2;JucePlugin_VersionString="1.0.2";JucePlugin_VersionCode=0x10002;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategSynth;JucePlugin_LV2PluginClass=InstrumentPlugin;JucePlugin_Vst3Category="Instrument|Synth";JucePlugin_AUMainType='aumu';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=TapeGhostAU;JucePlugin_AUExportPrefixQuoted="TapeGhostAU";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=2048;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID="com.ArtemiyTrega.TapeGhost.arafactory.1.0.2";JucePlugin_ARADocumentArchiveID="com.ArtemiyTrega.TapeGhost.aradocumentarchive.1";JucePlugin_ARACompatibleArchiveIDs="";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JUCE_WEB_BROWSER=0;JUCE_USE_CURL=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;DEBUG=1;_DEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_utils=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=1;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;JUCE_SHARED_CODE=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_IsSynth=1;JucePlugin_ManufacturerCode=0x59726e31;JucePlugin_Manufacturer=\"ArtemiyTrega\";JucePlugin_ManufacturerWebsite=\"\";JucePlugin_ManufacturerEmail=\"\";JucePlugin_PluginCode=0x54706773;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=1;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name=\"TapeGhost\";JucePlugin_Desc=\"TapeGhost\";JucePlugin_Version=1.0.2;JucePlugin_VersionString=\"1.0.2\";JucePlugin_VersionCode=0x10002;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategSynth;JucePlugin_LV2PluginClass=InstrumentPlugin;JucePlugin_Vst3Category=\"Instrument|Synth\";JucePlugin_AUMainType='aumu';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=TapeGhostAU;JucePlugin_AUExportPrefixQuoted=\"TapeGhostAU\";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=2048;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID=\"com.ArtemiyTrega.TapeGhost.arafactory.1.0.2\";JucePlugin_ARADocumentArchiveID=\"com.ArtemiyTrega.TapeGhost.aradocumentarchive.1\";JucePlugin_ARACompatibleArchiveIDs=\"\";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JUCE_WEB_BROWSER=0;JUCE_USE_CURL=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;DEBUG=1;_DEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_utils=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode;Z:\dipl\TapeGhost\Source;Z:\dipl\TapeGhost\JUCE\modules;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode;Z:\dipl\TapeGhost\Source;Z:\dipl\TapeGhost\JUCE\modules;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode;Z:\dipl\TapeGhost\Source;Z:\dipl\TapeGhost\JUCE\modules;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8 /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Full</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=1;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;JUCE_SHARED_CODE=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_IsSynth=1;JucePlugin_ManufacturerCode=0x59726e31;JucePlugin_Manufacturer="ArtemiyTrega";JucePlugin_ManufacturerWebsite="";JucePlugin_ManufacturerEmail="";JucePlugin_PluginCode=0x54706773;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=1;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name="TapeGhost";JucePlugin_Desc="TapeGhost";JucePlugin_Version=1.0.2;JucePlugin_VersionString="1.0.2";JucePlugin_VersionCode=0x10002;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategSynth;JucePlugin_LV2PluginClass=InstrumentPlugin;JucePlugin_Vst3Category="Instrument|Synth";JucePlugin_AUMainType='aumu';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=TapeGhostAU;JucePlugin_AUExportPrefixQuoted="TapeGhostAU";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=2048;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID="com.ArtemiyTrega.TapeGhost.arafactory.1.0.2";JucePlugin_ARADocumentArchiveID="com.ArtemiyTrega.TapeGhost.aradocumentarchive.1";JucePlugin_ARACompatibleArchiveIDs="";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JUCE_WEB_BROWSER=0;JUCE_USE_CURL=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_utils=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=1;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;JUCE_SHARED_CODE=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_IsSynth=1;JucePlugin_ManufacturerCode=0x59726e31;JucePlugin_Manufacturer=\"ArtemiyTrega\";JucePlugin_ManufacturerWebsite=\"\";JucePlugin_ManufacturerEmail=\"\";JucePlugin_PluginCode=0x54706773;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=1;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name=\"TapeGhost\";JucePlugin_Desc=\"TapeGhost\";JucePlugin_Version=1.0.2;JucePlugin_VersionString=\"1.0.2\";JucePlugin_VersionCode=0x10002;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategSynth;JucePlugin_LV2PluginClass=InstrumentPlugin;JucePlugin_Vst3Category=\"Instrument|Synth\";JucePlugin_AUMainType='aumu';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=TapeGhostAU;JucePlugin_AUExportPrefixQuoted=\"TapeGhostAU\";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=2048;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID=\"com.ArtemiyTrega.TapeGhost.arafactory.1.0.2\";JucePlugin_ARADocumentArchiveID=\"com.ArtemiyTrega.TapeGhost.aradocumentarchive.1\";JucePlugin_ARACompatibleArchiveIDs=\"\";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JUCE_WEB_BROWSER=0;JUCE_USE_CURL=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_utils=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode;Z:\dipl\TapeGhost\Source;Z:\dipl\TapeGhost\JUCE\modules;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode;Z:\dipl\TapeGhost\Source;Z:\dipl\TapeGhost\JUCE\modules;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode;Z:\dipl\TapeGhost\Source;Z:\dipl\TapeGhost\JUCE\modules;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8 /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Full</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=1;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;JUCE_SHARED_CODE=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_IsSynth=1;JucePlugin_ManufacturerCode=0x59726e31;JucePlugin_Manufacturer="ArtemiyTrega";JucePlugin_ManufacturerWebsite="";JucePlugin_ManufacturerEmail="";JucePlugin_PluginCode=0x54706773;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=1;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name="TapeGhost";JucePlugin_Desc="TapeGhost";JucePlugin_Version=1.0.2;JucePlugin_VersionString="1.0.2";JucePlugin_VersionCode=0x10002;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategSynth;JucePlugin_LV2PluginClass=InstrumentPlugin;JucePlugin_Vst3Category="Instrument|Synth";JucePlugin_AUMainType='aumu';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=TapeGhostAU;JucePlugin_AUExportPrefixQuoted="TapeGhostAU";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=2048;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID="com.ArtemiyTrega.TapeGhost.arafactory.1.0.2";JucePlugin_ARADocumentArchiveID="com.ArtemiyTrega.TapeGhost.aradocumentarchive.1";JucePlugin_ARACompatibleArchiveIDs="";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JUCE_WEB_BROWSER=0;JUCE_USE_CURL=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_utils=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=1;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;JUCE_SHARED_CODE=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_IsSynth=1;JucePlugin_ManufacturerCode=0x59726e31;JucePlugin_Manufacturer=\"ArtemiyTrega\";JucePlugin_ManufacturerWebsite=\"\";JucePlugin_ManufacturerEmail=\"\";JucePlugin_PluginCode=0x54706773;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=1;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name=\"TapeGhost\";JucePlugin_Desc=\"TapeGhost\";JucePlugin_Version=1.0.2;JucePlugin_VersionString=\"1.0.2\";JucePlugin_VersionCode=0x10002;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategSynth;JucePlugin_LV2PluginClass=InstrumentPlugin;JucePlugin_Vst3Category=\"Instrument|Synth\";JucePlugin_AUMainType='aumu';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=TapeGhostAU;JucePlugin_AUExportPrefixQuoted=\"TapeGhostAU\";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=2048;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID=\"com.ArtemiyTrega.TapeGhost.arafactory.1.0.2\";JucePlugin_ARADocumentArchiveID=\"com.ArtemiyTrega.TapeGhost.aradocumentarchive.1\";JucePlugin_ARACompatibleArchiveIDs=\"\";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JUCE_WEB_BROWSER=0;JUCE_USE_CURL=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_utils=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode;Z:\dipl\TapeGhost\Source;Z:\dipl\TapeGhost\JUCE\modules;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode;Z:\dipl\TapeGhost\Source;Z:\dipl\TapeGhost\JUCE\modules;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode;Z:\dipl\TapeGhost\Source;Z:\dipl\TapeGhost\JUCE\modules;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8 /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Full</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=1;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;JUCE_SHARED_CODE=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_IsSynth=1;JucePlugin_ManufacturerCode=0x59726e31;JucePlugin_Manufacturer="ArtemiyTrega";JucePlugin_ManufacturerWebsite="";JucePlugin_ManufacturerEmail="";JucePlugin_PluginCode=0x54706773;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=1;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name="TapeGhost";JucePlugin_Desc="TapeGhost";JucePlugin_Version=1.0.2;JucePlugin_VersionString="1.0.2";JucePlugin_VersionCode=0x10002;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategSynth;JucePlugin_LV2PluginClass=InstrumentPlugin;JucePlugin_Vst3Category="Instrument|Synth";JucePlugin_AUMainType='aumu';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=TapeGhostAU;JucePlugin_AUExportPrefixQuoted="TapeGhostAU";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=2048;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID="com.ArtemiyTrega.TapeGhost.arafactory.1.0.2";JucePlugin_ARADocumentArchiveID="com.ArtemiyTrega.TapeGhost.aradocumentarchive.1";JucePlugin_ARACompatibleArchiveIDs="";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JUCE_WEB_BROWSER=0;JUCE_USE_CURL=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_utils=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=1;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;JUCE_SHARED_CODE=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_IsSynth=1;JucePlugin_ManufacturerCode=0x59726e31;JucePlugin_Manufacturer=\"ArtemiyTrega\";JucePlugin_ManufacturerWebsite=\"\";JucePlugin_ManufacturerEmail=\"\";JucePlugin_PluginCode=0x54706773;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=1;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name=\"TapeGhost\";JucePlugin_Desc=\"TapeGhost\";JucePlugin_Version=1.0.2;JucePlugin_VersionString=\"1.0.2\";JucePlugin_VersionCode=0x10002;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategSynth;JucePlugin_LV2PluginClass=InstrumentPlugin;JucePlugin_Vst3Category=\"Instrument|Synth\";JucePlugin_AUMainType='aumu';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=TapeGhostAU;JucePlugin_AUExportPrefixQuoted=\"TapeGhostAU\";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXIdentifier=com.ArtemiyTrega.TapeGhost;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=2048;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID=\"com.ArtemiyTrega.TapeGhost.arafactory.1.0.2\";JucePlugin_ARADocumentArchiveID=\"com.ArtemiyTrega.TapeGhost.aradocumentarchive.1\";JucePlugin_ARACompatibleArchiveIDs=\"\";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JUCE_WEB_BROWSER=0;JUCE_USE_CURL=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_utils=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode;Z:\dipl\TapeGhost\Source;Z:\dipl\TapeGhost\JUCE\modules;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode;Z:\dipl\TapeGhost\Source;Z:\dipl\TapeGhost\JUCE\modules;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="Z:\dipl\TapeGhost\build\CMakeFiles\12908372dc8939f8e1b9b460c5ea11cf\JuceHeader.h.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generating TapeGhost_artefacts/JuceLibraryCode/JuceHeader.h</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+JUCE\tools\extras\Build\juceaide\juceaide_artefacts\Custom\juceaide.exe header Z:/dipl/TapeGhost/build/TapeGhost_artefacts/JuceLibraryCode/Debug/Defs.txt Z:/dipl/TapeGhost/build/TapeGhost_artefacts/JuceLibraryCode/JuceHeader.h
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode\Debug\Defs.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode\JuceHeader.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generating TapeGhost_artefacts/JuceLibraryCode/JuceHeader.h</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+JUCE\tools\extras\Build\juceaide\juceaide_artefacts\Custom\juceaide.exe header Z:/dipl/TapeGhost/build/TapeGhost_artefacts/JuceLibraryCode/Release/Defs.txt Z:/dipl/TapeGhost/build/TapeGhost_artefacts/JuceLibraryCode/JuceHeader.h
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode\Release\Defs.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode\JuceHeader.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Generating TapeGhost_artefacts/JuceLibraryCode/JuceHeader.h</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+JUCE\tools\extras\Build\juceaide\juceaide_artefacts\Custom\juceaide.exe header Z:/dipl/TapeGhost/build/TapeGhost_artefacts/JuceLibraryCode/MinSizeRel/Defs.txt Z:/dipl/TapeGhost/build/TapeGhost_artefacts/JuceLibraryCode/JuceHeader.h
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode\MinSizeRel\Defs.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode\JuceHeader.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Generating TapeGhost_artefacts/JuceLibraryCode/JuceHeader.h</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+JUCE\tools\extras\Build\juceaide\juceaide_artefacts\Custom\juceaide.exe header Z:/dipl/TapeGhost/build/TapeGhost_artefacts/JuceLibraryCode/RelWithDebInfo/Defs.txt Z:/dipl/TapeGhost/build/TapeGhost_artefacts/JuceLibraryCode/JuceHeader.h
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode\RelWithDebInfo\Defs.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode\JuceHeader.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="Z:\dipl\TapeGhost\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule Z:/dipl/TapeGhost/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SZ:/dipl/TapeGhost -BZ:/dipl/TapeGhost/build --check-stamp-file Z:/dipl/TapeGhost/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeCCompiler.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeCXXCompiler.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeRCCompiler.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeSystem.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Z:\dipl\TapeGhost\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule Z:/dipl/TapeGhost/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SZ:/dipl/TapeGhost -BZ:/dipl/TapeGhost/build --check-stamp-file Z:/dipl/TapeGhost/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeCCompiler.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeCXXCompiler.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeRCCompiler.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeSystem.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Z:\dipl\TapeGhost\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule Z:/dipl/TapeGhost/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SZ:/dipl/TapeGhost -BZ:/dipl/TapeGhost/build --check-stamp-file Z:/dipl/TapeGhost/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeCCompiler.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeCXXCompiler.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeRCCompiler.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeSystem.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Z:\dipl\TapeGhost\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule Z:/dipl/TapeGhost/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SZ:/dipl/TapeGhost -BZ:/dipl/TapeGhost/build --check-stamp-file Z:/dipl/TapeGhost/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeCCompiler.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeCXXCompiler.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeRCCompiler.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\4.5.1\CMakeSystem.cmake;Z:\dipl\TapeGhost\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Z:\dipl\TapeGhost\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Z:\dipl\TapeGhost\build\TapeGhost_artefacts\JuceLibraryCode\JuceHeader.h" />
+    <ClCompile Include="Z:\dipl\TapeGhost\Source\PluginProcessor.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\Source\PluginEditor.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors\juce_audio_processors.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_gui_extra\juce_gui_extra.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_gui_basics\juce_gui_basics.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_gui_basics\juce_gui_basics_2.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_gui_basics\juce_gui_basics_3.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_gui_basics\juce_gui_basics_4.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_gui_basics\juce_gui_basics_5.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_graphics\juce_graphics.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_graphics\juce_graphics_Harfbuzz.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_graphics\juce_graphics_Sheenbidi.c" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_events\juce_events.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_core\juce_core.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_core\juce_core_CompilationTime.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_data_structures\juce_data_structures.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\juce_audio_processors_headless.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\juce_audio_processors_headless_ara.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_audio_processors_headless\juce_audio_processors_headless_lv2_libs.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_audio_basics\juce_audio_basics.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_audio_utils\juce_audio_utils.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_audio_formats\juce_audio_formats.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_audio_devices\juce_audio_devices.cpp" />
+    <ClCompile Include="Z:\dipl\TapeGhost\JUCE\modules\juce_dsp\juce_dsp.cpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="Z:\dipl\TapeGhost\build\ZERO_CHECK.vcxproj">
+      <Project>{07E888F3-3B6E-34E6-B6D2-4313A3390DF4}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

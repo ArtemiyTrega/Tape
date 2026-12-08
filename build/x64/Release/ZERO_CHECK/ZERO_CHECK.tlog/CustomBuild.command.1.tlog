@@ -1,0 +1,10 @@
+^Z:\DIPL\TAPEGHOST\BUILD\CMAKEFILES\81DD2A71A946C59415CDA71047671CAC\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SZ:/dipl/TapeGhost -BZ:/dipl/TapeGhost/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file Z:/dipl/TapeGhost/build/TapeGhost.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

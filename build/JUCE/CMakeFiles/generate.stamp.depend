@@ -1,0 +1,12 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.5/Modules/BasicConfigVersion-SamePatchVersion.cmake.in
+C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeDependentOption.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/CMakePackageConfigHelpers.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/WriteBasicConfigVersionFile.cmake
+Z:/dipl/TapeGhost/JUCE/CMakeLists.txt
+Z:/dipl/TapeGhost/JUCE/extras/Build/CMake/JUCECheckAtomic.cmake
+Z:/dipl/TapeGhost/JUCE/extras/Build/CMake/JUCEConfig.cmake.in
+Z:/dipl/TapeGhost/JUCE/extras/Build/CMake/JUCEHelperTargets.cmake
+Z:/dipl/TapeGhost/JUCE/extras/Build/CMake/JUCEModuleSupport.cmake
+Z:/dipl/TapeGhost/JUCE/extras/Build/CMake/JUCEUtils.cmake
+Z:/dipl/TapeGhost/build/CMakeFiles/cmake.verify_globs

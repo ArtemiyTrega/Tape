@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"Z:/dipl/TapeGhost/build/vst3_helpers/TapeGhost/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

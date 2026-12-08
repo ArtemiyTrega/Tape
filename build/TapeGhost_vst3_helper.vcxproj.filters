@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="Z:\dipl\TapeGhost\build\CMakeFiles\81dd2a71a946c59415cda71047671cac\TapeGhost_vst3_helper.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Z:\dipl\TapeGhost\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Z:\dipl\TapeGhost\build\CMakeFiles\TapeGhost_vst3_helper" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{4D97934C-A464-3050-908C-8DD5CC27D9CD}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,14 @@
+Z:/dipl/TapeGhost/build/CMakeFiles/TapeGhost.dir
+Z:/dipl/TapeGhost/build/CMakeFiles/TapeGhost_All.dir
+Z:/dipl/TapeGhost/build/CMakeFiles/TapeGhost_Standalone.dir
+Z:/dipl/TapeGhost/build/CMakeFiles/TapeGhost_rc_lib.dir
+Z:/dipl/TapeGhost/build/CMakeFiles/TapeGhost_VST3.dir
+Z:/dipl/TapeGhost/build/CMakeFiles/TapeGhost_vst3_helper.dir
+Z:/dipl/TapeGhost/build/CMakeFiles/INSTALL.dir
+Z:/dipl/TapeGhost/build/CMakeFiles/ALL_BUILD.dir
+Z:/dipl/TapeGhost/build/CMakeFiles/ZERO_CHECK.dir
+Z:/dipl/TapeGhost/build/JUCE/CMakeFiles/INSTALL.dir
+Z:/dipl/TapeGhost/build/JUCE/CMakeFiles/ALL_BUILD.dir
+Z:/dipl/TapeGhost/build/JUCE/modules/CMakeFiles/INSTALL.dir
+Z:/dipl/TapeGhost/build/JUCE/extras/Build/CMakeFiles/INSTALL.dir
+Z:/dipl/TapeGhost/build/JUCE/extras/Build/juceaide/CMakeFiles/INSTALL.dir

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="Z:\dipl\TapeGhost\build\JUCE\tools\CMakeFiles\f8e41e55c319f677e6c5583f8d9e15c0\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{DB98E42B-E801-35D2-9715-E17C608666B3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

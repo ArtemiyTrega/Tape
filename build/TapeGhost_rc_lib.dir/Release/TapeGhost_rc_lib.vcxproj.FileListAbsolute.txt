@@ -1,0 +1,1 @@
+Z:\dipl\TapeGhost\build\TapeGhost_rc_lib.dir\Release\TapeGhost_rc_lib.lib

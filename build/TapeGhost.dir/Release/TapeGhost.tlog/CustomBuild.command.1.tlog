@@ -1,0 +1,20 @@
+^Z:\DIPL\TAPEGHOST\BUILD\CMAKEFILES\12908372DC8939F8E1B9B460C5EA11CF\JUCEHEADER.H.RULE
+setlocal
+JUCE\tools\extras\Build\juceaide\juceaide_artefacts\Custom\juceaide.exe header Z:/dipl/TapeGhost/build/TapeGhost_artefacts/JuceLibraryCode/Release/Defs.txt Z:/dipl/TapeGhost/build/TapeGhost_artefacts/JuceLibraryCode/JuceHeader.h
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^Z:\DIPL\TAPEGHOST\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SZ:/dipl/TapeGhost -BZ:/dipl/TapeGhost/build --check-stamp-file Z:/dipl/TapeGhost/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

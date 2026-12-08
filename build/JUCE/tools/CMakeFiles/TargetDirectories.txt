@@ -1,0 +1,7 @@
+Z:/dipl/TapeGhost/build/JUCE/tools/CMakeFiles/INSTALL.dir
+Z:/dipl/TapeGhost/build/JUCE/tools/CMakeFiles/ALL_BUILD.dir
+Z:/dipl/TapeGhost/build/JUCE/tools/CMakeFiles/ZERO_CHECK.dir
+Z:/dipl/TapeGhost/build/JUCE/tools/modules/CMakeFiles/INSTALL.dir
+Z:/dipl/TapeGhost/build/JUCE/tools/extras/Build/CMakeFiles/INSTALL.dir
+Z:/dipl/TapeGhost/build/JUCE/tools/extras/Build/juceaide/CMakeFiles/juceaide.dir
+Z:/dipl/TapeGhost/build/JUCE/tools/extras/Build/juceaide/CMakeFiles/INSTALL.dir

@@ -1,0 +1,14 @@
+Z:\dipl\TapeGhost\JUCE\extras\Build\juceaide\Main.cpp;Z:\dipl\TapeGhost\build\JUCE\tools\extras\Build\juceaide\juceaide.dir\Custom\Main.obj
+Z:\dipl\TapeGhost\JUCE\extras\Build\juce_build_tools\juce_build_tools.cpp;Z:\dipl\TapeGhost\build\JUCE\tools\extras\Build\juceaide\juceaide.dir\Custom\juce_build_tools.obj
+Z:\dipl\TapeGhost\JUCE\modules\juce_gui_basics\juce_gui_basics.cpp;Z:\dipl\TapeGhost\build\JUCE\tools\extras\Build\juceaide\juceaide.dir\Custom\juce_gui_basics.obj
+Z:\dipl\TapeGhost\JUCE\modules\juce_gui_basics\juce_gui_basics_2.cpp;Z:\dipl\TapeGhost\build\JUCE\tools\extras\Build\juceaide\juceaide.dir\Custom\juce_gui_basics_2.obj
+Z:\dipl\TapeGhost\JUCE\modules\juce_gui_basics\juce_gui_basics_3.cpp;Z:\dipl\TapeGhost\build\JUCE\tools\extras\Build\juceaide\juceaide.dir\Custom\juce_gui_basics_3.obj
+Z:\dipl\TapeGhost\JUCE\modules\juce_gui_basics\juce_gui_basics_4.cpp;Z:\dipl\TapeGhost\build\JUCE\tools\extras\Build\juceaide\juceaide.dir\Custom\juce_gui_basics_4.obj
+Z:\dipl\TapeGhost\JUCE\modules\juce_gui_basics\juce_gui_basics_5.cpp;Z:\dipl\TapeGhost\build\JUCE\tools\extras\Build\juceaide\juceaide.dir\Custom\juce_gui_basics_5.obj
+Z:\dipl\TapeGhost\JUCE\modules\juce_graphics\juce_graphics.cpp;Z:\dipl\TapeGhost\build\JUCE\tools\extras\Build\juceaide\juceaide.dir\Custom\juce_graphics.obj
+Z:\dipl\TapeGhost\JUCE\modules\juce_graphics\juce_graphics_Harfbuzz.cpp;Z:\dipl\TapeGhost\build\JUCE\tools\extras\Build\juceaide\juceaide.dir\Custom\juce_graphics_Harfbuzz.obj
+Z:\dipl\TapeGhost\JUCE\modules\juce_graphics\juce_graphics_Sheenbidi.c;Z:\dipl\TapeGhost\build\JUCE\tools\extras\Build\juceaide\juceaide.dir\Custom\juce_graphics_Sheenbidi.obj
+Z:\dipl\TapeGhost\JUCE\modules\juce_events\juce_events.cpp;Z:\dipl\TapeGhost\build\JUCE\tools\extras\Build\juceaide\juceaide.dir\Custom\juce_events.obj
+Z:\dipl\TapeGhost\JUCE\modules\juce_core\juce_core.cpp;Z:\dipl\TapeGhost\build\JUCE\tools\extras\Build\juceaide\juceaide.dir\Custom\juce_core.obj
+Z:\dipl\TapeGhost\JUCE\modules\juce_core\juce_core_CompilationTime.cpp;Z:\dipl\TapeGhost\build\JUCE\tools\extras\Build\juceaide\juceaide.dir\Custom\juce_core_CompilationTime.obj
+Z:\dipl\TapeGhost\JUCE\modules\juce_data_structures\juce_data_structures.cpp;Z:\dipl\TapeGhost\build\JUCE\tools\extras\Build\juceaide\juceaide.dir\Custom\juce_data_structures.obj

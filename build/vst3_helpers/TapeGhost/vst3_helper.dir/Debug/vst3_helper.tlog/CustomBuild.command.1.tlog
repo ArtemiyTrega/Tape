@@ -1,0 +1,10 @@
+^Z:\DIPL\TAPEGHOST\JUCE\EXTRAS\BUILD\CMAKE\JUCE_VST3_HELPER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SZ:/dipl/TapeGhost/JUCE/extras/Build/CMake/juce_vst3_helper -BZ:/dipl/TapeGhost/build/vst3_helpers/TapeGhost --check-stamp-file Z:/dipl/TapeGhost/build/vst3_helpers/TapeGhost/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,3 @@
+Z:/dipl/TapeGhost/build/vst3_helpers/TapeGhost/CMakeFiles/vst3_helper.dir
+Z:/dipl/TapeGhost/build/vst3_helpers/TapeGhost/CMakeFiles/ALL_BUILD.dir
+Z:/dipl/TapeGhost/build/vst3_helpers/TapeGhost/CMakeFiles/ZERO_CHECK.dir

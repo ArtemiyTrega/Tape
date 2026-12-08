@@ -1,0 +1,10 @@
+^Z:\DIPL\TAPEGHOST\BUILD\JUCE\TOOLS\CMAKEFILES\DB68721792EAF5875B9C62F4302556DE\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SZ:/dipl/TapeGhost/JUCE -BZ:/dipl/TapeGhost/build/JUCE/tools --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file Z:/dipl/TapeGhost/build/JUCE/tools/JUCE.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
